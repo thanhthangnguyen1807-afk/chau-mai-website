@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ — Công ty TNHH Nông Lâm Nghiệp Châu Mai</title>
+    <meta name="description" content="Liên hệ Công ty TNHH Nông Lâm Nghiệp Châu Mai để được tư vấn giống cây, đặt hàng nông sản hoặc hợp tác nghiên cứu.">
+    <meta property="og:title" content="Liên hệ — Châu Mai">
+    <meta property="og:image" content="Images/Banner_trangchu.jpg">
+    <link rel="icon" href="Images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body data-page="contact">
+    <a class="skip-link" href="#main">Bỏ qua đến nội dung</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Đường dẫn"><a href="index.html">Trang chủ</a><span>/</span><span>Liên hệ</span></nav>
+                <h1>Liên hệ với chúng tôi</h1>
+                <p class="lead">Tư vấn giống cây, đặt hàng hay hợp tác nghiên cứu — hãy để lại lời nhắn, chúng tôi sẽ phản hồi sớm nhất.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid">
+                <div>
+                    <span class="eyebrow">Thông tin liên hệ</span>
+                    <h2>Ghé thăm hoặc gọi cho chúng tôi</h2>
+                    <ul class="contact-list">
+                        <li>
+                            <span class="icon"><i class="fas fa-location-dot"></i></span>
+                            <div><span class="label">Địa chỉ</span><span class="value" data-site="address"></span></div>
+                        </li>
+                        <li>
+                            <span class="icon"><i class="fas fa-phone"></i></span>
+                            <div><span class="label">Điện thoại</span><span class="value" data-site="phone"></span></div>
+                        </li>
+                        <li>
+                            <span class="icon"><i class="fas fa-envelope"></i></span>
+                            <div><span class="label">Email</span><span class="value" data-site="email"></span></div>
+                        </li>
+                        <li>
+                            <span class="icon"><i class="fas fa-clock"></i></span>
+                            <div><span class="label">Giờ làm việc</span><span class="value" data-site="hours"></span></div>
+                        </li>
+                    </ul>
+                    <div class="contact-social">
+                        <span class="label eyebrow">Kết nối</span>
+                        <div data-social></div>
+                    </div>
+                </div>
+
+                <div class="form-card" id="form">
+                    <h3>Gửi tin nhắn</h3>
+                    <form id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="name">Họ và tên</label>
+                                <input type="text" id="name" name="name" required autocomplete="name" placeholder="Nguyễn Văn A">
+                            </div>
+                            <div class="field">
+                                <label for="phone">Số điện thoại <span class="opt">(tùy chọn)</span></label>
+                                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="09xx xxx xxx">
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required autocomplete="email" placeholder="ban@email.com">
+                        </div>
+                        <div class="field">
+                            <label for="subject">Tiêu đề</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Ví dụ: Yêu cầu báo giá cây giống">
+                        </div>
+                        <div class="field">
+                            <label for="message">Nội dung</label>
+                            <textarea id="message" name="message" required placeholder="Nội dung bạn muốn gửi…"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--block">Gửi tin nhắn <i class="fas fa-paper-plane"></i></button>
+                        <p class="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-wrap" aria-label="Bản đồ">
+            <iframe
+                title="Vị trí Châu Mai trên Google Maps"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3727.7463355664363!2d105.57408097471057!3d20.882272192794858!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3134459a74e5c1c7%3A0x4464f45dd505eb98!2zVHJ1bmcgVMOibSBOZ2hpw6puIEPhu6l1ICYgUGjDoXQgVHJp4buDbiBDw6J5IEPDsyBNw7pp!5e0!3m2!1sen!2s!4v1748140434451!5m2!1sen!2s"
+                allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+</body>
+</html>

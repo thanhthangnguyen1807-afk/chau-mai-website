@@ -1,0 +1,11 @@
+# Video gốc quá nặng (83 MB) — sẽ thêm lại sau khi nén
+Videos/
+
+# Bản giao diện cũ
+_backup_v1/
+
+# Editor / hệ điều hành
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
